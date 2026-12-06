@@ -1,3 +1,4 @@
+import usePageTitle from '../usePageTitle'
 import { useSearchParams } from 'react-router-dom'
 import PageHeader from '../components/PageHeader'
 import ProjectGrid from '../components/ProjectGrid'
@@ -5,6 +6,7 @@ import Tag from '../components/Tag'
 import { allTags, sortedProjects } from '../data/projects'
 
 export default function Projects() {
+  usePageTitle('Projects')
   // Keep the filter in the URL (?tag=React) so filtered views are linkable.
   const [params, setParams] = useSearchParams()
   const active = params.get('tag')

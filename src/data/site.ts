@@ -18,7 +18,7 @@ export const site = {
 export const experience = [
   {
     company: 'Flock Safety',
-    title: 'Software Engineer',
+    title: 'Software Engineer III',
     dates: 'Jun 2024 – Dec 2026',
     points: [
       'Microservices handling 200,000+ API calls per minute from IoT devices.',

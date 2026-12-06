@@ -1,9 +1,11 @@
+import usePageTitle from '../usePageTitle'
 import Experience from '../components/Experience'
 import PageHeader from '../components/PageHeader'
 import Patent from '../components/Patent'
 import { education, site } from '../data/site'
 
 export default function ExperiencePage() {
+  usePageTitle('Experience')
   return (
     <section className="py-20">
       <PageHeader title="Experience.">

@@ -1,3 +1,4 @@
+import usePageTitle from '../usePageTitle'
 import { Link, useParams } from 'react-router-dom'
 import Gallery from '../components/Gallery'
 import PageHeader from '../components/PageHeader'
@@ -9,6 +10,7 @@ import NotFound from './NotFound'
 export default function ProjectDetail() {
   const { slug } = useParams()
   const project = slug ? getProject(slug) : undefined
+  usePageTitle(project?.title ?? 'Not found')
   if (!project) return <NotFound />
 
   const { live, repo } = project.links ?? {}

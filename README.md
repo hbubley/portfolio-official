@@ -18,4 +18,4 @@ Site-wide info (name, bio, links) lives in `src/data/site.ts`.
 ## Deploy
 Live at **https://haleybubley.com** (Vercel; www redirects to the bare domain).
 
-Every push to `main` deploys to production automatically; other branches get preview URLs. `vercel.json` rewrites all paths to `index.html` so client-side routes like `/projects/cointerview` load directly.
+Every push to `main` deploys to production automatically; other branches get preview URLs. `npm run build` runs `scripts/prerender.ts` after Vite, which writes an HTML file per route (each with its own title, description and share card), plus `404.html` and `sitemap.xml`. `vercel.json` turns on `cleanUrls` so `/about` serves `about.html`; unknown paths get a real 404. When you add a page, add it to `src/data/meta.ts` too.

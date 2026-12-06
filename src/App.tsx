@@ -1,4 +1,4 @@
-import { useEffect } from 'react'
+import { useEffect, useRef } from 'react'
 import { Outlet, Route, Routes, useLocation } from 'react-router-dom'
 import Footer from './components/Footer'
 import Nav from './components/Nav'
@@ -11,8 +11,16 @@ import Projects from './pages/Projects'
 
 function Layout() {
   const { pathname } = useLocation()
+  const firstLoad = useRef(true)
   useEffect(() => {
     window.scrollTo(0, 0)
+    // After client-side navigation, move focus to the new page's h1 so screen
+    // readers announce it. Skip the initial load so focus starts at the top.
+    if (firstLoad.current) {
+      firstLoad.current = false
+      return
+    }
+    document.querySelector<HTMLElement>('main h1')?.focus({ preventScroll: true })
   }, [pathname])
 
   return (

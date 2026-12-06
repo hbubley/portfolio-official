@@ -1,3 +1,4 @@
+import usePageTitle from '../usePageTitle'
 import { Link } from 'react-router-dom'
 import Experience from '../components/Experience'
 import PageHeader from '../components/PageHeader'
@@ -14,12 +15,13 @@ function SectionTitle({ children }: { children: string }) {
 }
 
 export default function Home() {
+  usePageTitle()
   const featured = sortedProjects.filter((p) => p.featured)
 
   return (
     <>
-      {/* One idea per screen: the intro fills the first view, vertically centered. */}
-      <section className="flex min-h-[calc(100svh-70px)] flex-col justify-center py-16">
+      {/* Kept compact so Experience starts near the fold for people skimming. */}
+      <section className="pt-20 pb-8 sm:pt-28">
         <p className="mb-6">
           {site.role} · {site.location}
         </p>

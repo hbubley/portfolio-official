@@ -5,7 +5,7 @@ import PixelBar from './PixelBar'
 export default function PageHeader({ title, children }: { title: string; children?: ReactNode }) {
   return (
     <header>
-      <h1 className="text-[40px] leading-[1.1] font-bold sm:text-[52px]">{title}</h1>
+      <h1 tabIndex={-1} className="text-[40px] leading-[1.1] font-bold sm:text-[52px]">{title}</h1>
       <PixelBar className="mt-7" />
       {children && <div className="mt-8 max-w-xl text-lg">{children}</div>}
     </header>

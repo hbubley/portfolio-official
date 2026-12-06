@@ -2,7 +2,9 @@
 
 /* "Paper Pixel": flat colors, hard edges, one accent. */
 @theme {
-  --font-sans: "Pixelify Sans", ui-monospace, "SF Mono", Menlo, monospace;
+  /* Body text uses a plain sans for readability; the pixel font is for headings and labels. */
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-pixel: "Pixelify Sans", ui-monospace, "SF Mono", Menlo, monospace;
   --color-paper: #f4f1ea;  /* background */
   --color-ink: #1b1f24;    /* text, filled pixels */
   --color-sand: #ddd7cb;   /* empty pixels, borders */
@@ -11,6 +13,17 @@
 
 html {
   @apply bg-paper font-sans text-ink antialiased;
+}
+
+h1,
+h2,
+h3 {
+  @apply font-pixel;
+}
+
+/* Headings get focus on navigation (for screen readers); no ring needed there. */
+[tabindex="-1"]:focus {
+  outline: none;
 }
 
 ::selection {

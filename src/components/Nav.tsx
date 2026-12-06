@@ -11,7 +11,7 @@ export default function Nav() {
   return (
     <header className="sticky top-0 z-40 border-b-2 border-sand bg-paper">
       <nav className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-x-8 gap-y-3 px-6 py-5 sm:px-12">
-        <Link to="/" className="font-bold">
+        <Link to="/" className="font-pixel font-bold">
           {site.name}
         </Link>
         <ul className="flex gap-5 sm:gap-8">

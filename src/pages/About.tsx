@@ -1,9 +1,11 @@
+import usePageTitle from '../usePageTitle'
 import PageHeader from '../components/PageHeader'
 import { education, site, skills } from '../data/site'
 
 const link = 'underline decoration-2 underline-offset-4 hover:decoration-sand'
 
 export default function About() {
+  usePageTitle('About')
   return (
     <section className="py-20">
       <PageHeader title="About." />
