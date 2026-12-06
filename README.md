@@ -16,4 +16,6 @@ npm run dev
 Site-wide info (name, bio, links) lives in `src/data/site.ts`.
 
 ## Deploy
-Static build (`npm run build` → `dist/`). `vercel.json` / `public/_redirects` handle client-side routes on Vercel / Netlify.
+Live at **https://haleybubley.com** (Vercel; www redirects to the bare domain).
+
+Every push to `main` deploys to production automatically; other branches get preview URLs. `vercel.json` rewrites all paths to `index.html` so client-side routes like `/projects/cointerview` load directly.
