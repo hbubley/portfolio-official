@@ -6,7 +6,7 @@ export const site = {
   tagline: '6+ years building real-time systems, IoT infrastructure and AI tools. Hard problems welcome.',
   about: [
     'I am a full-stack engineer who likes owning hard systems end to end.',
-    'At Flock Safety I built services for a fleet of IoT devices. At Atmosphere I led a real-time trivia platform used in 30,000+ venues, and I am a named inventor on its patent.',
+    'At Flock Safety I built services and health monitoring for a fleet of 500,000+ IoT devices. At Atmosphere I led a real-time trivia platform used in 30,000+ venues, and I am a named inventor on its patent.',
     'On my own time I build AI tools with Claude.',
   ],
   github: 'https://github.com/hbubley',
@@ -21,9 +21,11 @@ export const experience = [
     title: 'Software Engineer III',
     dates: 'Jun 2024 – Dec 2026',
     points: [
-      'Microservices handling 200,000+ API calls per minute from IoT devices.',
-      'Fleet connectivity: FRP tunnel assignment and telemetry-based device health monitoring.',
-      'Agentic QA tool that traces code paths, seeds data, runs tests and fixes what it finds.',
+      'Low-latency microservices handling 200,000+ API calls per minute from continuously reporting IoT devices.',
+      'Device health monitoring for 500,000+ devices: analyzes telemetry to confirm health and flag reporting failures.',
+      'Owned FRP tunnel configuration and assignment for remote connectivity across the device fleet.',
+      'Agentic QA tool that traces affected code paths, seeds data, runs tests, applies fixes and re-validates, removing manual test planning and data seeding from each feature cycle.',
+      'AI-integrated Kanban interface that keeps ticket-specific context across every development stage.',
     ],
   },
   {
@@ -33,7 +35,8 @@ export const experience = [
     points: [
       'Led a real-time, multi-app trivia platform deployed to 30,000+ venues.',
       'Architected game-state and player data; NestJS, Redis, AWS and Pusher backend.',
-      'Drove test-driven development to about 90% coverage across iOS, Android and TV apps.',
+      'Drove test-driven development to about 90% coverage; shipped apps for iOS, Android, Android TV and tvOS.',
+      'Led sprint planning, backlog refinement and technical task breakdown.',
     ],
   },
   {
@@ -41,8 +44,10 @@ export const experience = [
     title: 'Front-End Developer',
     dates: 'Mar 2020 – Sep 2022',
     points: [
-      'Migrated a legacy jQuery app to React.',
-      'Built a React Native app end to end.',
+      'Migrated critical features of a legacy HTML/jQuery app to React.',
+      'Built a React care planning interface with customizable templates for assisted living teams.',
+      'Integrated third-party services, including speech transcription, into healthcare web apps.',
+      'Built a full-featured React Native app on my own, owning the mobile lifecycle end to end.',
     ],
   },
 ]
