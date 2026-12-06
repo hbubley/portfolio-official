@@ -6,7 +6,7 @@ export const site = {
   tagline: '6+ years building real-time systems, IoT infrastructure and AI tools. Hard problems welcome.',
   about: [
     'I am a full-stack engineer who likes owning hard systems end to end.',
-    'At Flock Safety I built services and health monitoring for a fleet of 500,000+ IoT devices. At Atmosphere I led a real-time trivia platform used in 30,000+ venues, and I am a named inventor on its patent.',
+    'At Flock Safety I built services and health monitoring for a fleet of 500,000+ IoT devices. At Atmosphere I led a real-time trivia platform used in 50,000+ venues, and I am a named inventor on its patent.',
     'On my own time I build AI tools with Claude.',
   ],
   github: 'https://github.com/hbubley',
@@ -33,7 +33,7 @@ export const experience = [
     title: 'Senior Software Engineer / Tech Lead',
     dates: 'Sep 2022 – May 2024',
     points: [
-      'Led a real-time, multi-app trivia platform deployed to 30,000+ venues.',
+      'Led a real-time, multi-app trivia platform deployed to 50,000+ venues.',
       'Architected game-state and player data; NestJS, Redis, AWS and Pusher backend.',
       'Drove test-driven development to about 90% coverage; shipped apps for iOS, Android, Android TV and tvOS.',
       'Led sprint planning, backlog refinement and technical task breakdown.',
