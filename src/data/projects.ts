@@ -89,15 +89,19 @@ export const projects: Project[] = [
     summary: 'Turns AI chat history into organized projects, with Claude-generated summaries and reusable skills.',
     description: [
       'Syncs Claude Code sessions and claude.ai exports into plain markdown. Flag a chat to make it a project with its own context and outcomes.',
-      'A zero-dependency Node server with a React UI. No database.',
+      'A zero-dependency Node server with a React UI styled with Tailwind CSS v4. No database.',
     ],
     highlights: [
       'Idempotent sync that keeps tracking chats after they move',
       'One-click summaries, skills and plans with Claude',
     ],
-    tags: ['React', 'Node.js', 'Claude API'],
-    cover: '/projects/chat-tracker/chat.jpg',
-    images: ['/projects/chat-tracker/chat.jpg', '/projects/chat-tracker/project.jpg'],
+    tags: ['React', 'Node.js', 'Tailwind', 'Claude API'],
+    cover: '/projects/chat-tracker/project.jpg',
+    images: [
+      '/projects/chat-tracker/project.jpg',
+      '/projects/chat-tracker/chat.jpg',
+      '/projects/chat-tracker/paste.jpg',
+    ],
     links: { repo: 'https://github.com/hbubley/chat-tracker' },
     featured: true,
     date: '2026-12',
