@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+/* "Paper Pixel": flat colors, hard edges, one accent. */
+@theme {
+  --font-sans: "Pixelify Sans", ui-monospace, "SF Mono", Menlo, monospace;
+  --color-paper: #f4f1ea;  /* background */
+  --color-ink: #1b1f24;    /* text, filled pixels */
+  --color-sand: #ddd7cb;   /* empty pixels, borders */
+  --color-accent: #d9480f; /* use once: the pixel bar cursor */
+}
+
+html {
+  @apply bg-paper font-sans text-ink antialiased;
+}
+
+::selection {
+  @apply bg-ink text-paper;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-ink);
+  outline-offset: 2px;
+}

@@ -1,0 +1,19 @@
+# Portfolio
+
+React + Vite + TypeScript + Tailwind v4. Projects are hardcoded in `src/data/projects.ts`, with no database.
+
+## Run
+```bash
+nvm use        # Node 24 (see .nvmrc)
+npm install
+npm run dev
+```
+
+## Add a project
+1. Put images in `public/projects/<slug>/` (e.g. `cover.png`, `shot-1.png`).
+2. Add an entry to `src/data/projects.ts`. Use `featured: true` to show it on the home page.
+
+Site-wide info (name, bio, links) lives in `src/data/site.ts`.
+
+## Deploy
+Static build (`npm run build` → `dist/`). `vercel.json` / `public/_redirects` handle client-side routes on Vercel / Netlify.
