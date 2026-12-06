@@ -11,7 +11,7 @@ export const projects: Project[] = [
     title: 'Cointerview',
     summary: 'Job-search tracker and interview prep. A kanban pipeline, a calendar, and per-role prep built from the user’s résumé and repos.',
     description: [
-      'Full-stack TypeScript: a React + Vite client and a Fastify API with Prisma on Neon Postgres. Add a company, pick the role from its live job board, and track it from application to offer.',
+      'Full-stack TypeScript: a React + Vite client styled with Tailwind CSS v4, and a Fastify API with Prisma on Neon Postgres. Add a company, pick the role from its live job board, and track it from application to offer.',
       'Each company gets a research summary, the job’s tech stack, prep documents, notes and every interview round. Claude matches the user’s experience to the job description and suggests what to highlight.',
     ],
     highlights: [
@@ -21,7 +21,7 @@ export const projects: Project[] = [
       'Google OAuth 2.0 with PKCE: invite-only sign-in and httpOnly sessions',
       'Separate Calendar consent with offline refresh tokens for two-way sync',
     ],
-    tags: ['TypeScript', 'React', 'Fastify', 'Postgres', 'Prisma', 'OAuth', 'Claude API'],
+    tags: ['TypeScript', 'React', 'Tailwind', 'Fastify', 'Postgres', 'Prisma', 'OAuth', 'Claude API'],
     cover: '/projects/cointerview/pipeline.jpg',
     coverFit: 'contain',
     images: [
@@ -105,11 +105,17 @@ export const projects: Project[] = [
   {
     slug: 'claude-skills',
     title: 'Claude Skills',
-    summary: 'Claude Code agent skills, including a timed mock-interview coach that tests and scores my code.',
+    summary: 'Three Claude Code agent skills: a résumé editor, a mock-interview coach and a README generator, with an eval suite.',
     description: [
-      'Each skill is a prompt plus references and scripts, symlinked into Claude Code. The interview skill writes a problem, runs a real timer, tests the solution, asks follow-ups and logs a rubric score.',
+      'Each skill is a prompt plus references and scripts, symlinked into Claude Code so edits take effect immediately.',
+      'The résumé editor proposes numbered edits, applies only the ones approved, and rebuilds an ATS-friendly PDF or Word file with Python. The interview coach runs a timed problem, tests the solution and logs a rubric score. The README generator reads the codebase, outlines first, then writes.',
     ],
-    tags: ['Claude Code', 'AI Agents', 'Prompt Engineering'],
+    highlights: [
+      'Eval suite: 3 test cases with 18 graders (no invented facts, original file kept, only approved edits)',
+      'Python tooling to extract, edit and rebuild PDF and .docx résumés',
+      'ATS-safe output: one column, real text, standard headings',
+    ],
+    tags: ['Claude Code', 'AI Agents', 'Prompt Engineering', 'Python', 'Evals'],
     links: { repo: 'https://github.com/hbubley/claude-skills' },
     date: '2026-12',
   },
