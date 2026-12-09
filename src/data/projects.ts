@@ -11,8 +11,8 @@ export const projects: Project[] = [
     title: 'Cointerview',
     summary: 'Job-search tracker and interview prep. A kanban pipeline, a calendar, and per-role prep built from the user’s résumé and repos.',
     description: [
-      'Full-stack TypeScript: a React + Vite client styled with Tailwind CSS v4, and a Fastify API with Prisma on Neon Postgres. Add a company, pick the role from its live job board, and track it from application to offer.',
-      'Each company gets a research summary, the job’s tech stack, prep documents, notes and every interview round. Claude matches the user’s experience to the job description and suggests what to highlight.',
+      'Full-stack TypeScript: a React + Vite client styled with Tailwind CSS v4, and a Fastify API with Prisma on Neon Postgres. Add a company, pick the role from its live job board, track it from application to offer, then close it out with how it ended and how far it got.',
+      'Each company gets a research summary, the job’s tech stack, prep documents, notes and every interview round. Claude matches the user’s experience to the job description and suggests what to highlight. A History view keeps every opportunity, open and closed, with a count of how far each one got.',
     ],
     highlights: [
       'Job lookup across the Greenhouse, Lever and Ashby APIs',
@@ -20,6 +20,7 @@ export const projects: Project[] = [
       'Résumé (PDF and Word) and repo analysis to build a profile',
       'Google OAuth 2.0 with PKCE: invite-only sign-in and httpOnly sessions',
       'Separate Calendar consent with offline refresh tokens for two-way sync',
+      'Quiet-card detection that prompts to close opportunities with no movement in 4 days',
     ],
     tags: ['TypeScript', 'React', 'Tailwind', 'Fastify', 'Postgres', 'Prisma', 'OAuth', 'Claude API'],
     cover: '/projects/cointerview/pipeline.jpg',
